@@ -23,16 +23,17 @@ Amazon DynamoDB
 Amazon EC2 Auto Scaling
 
 Supported Instance types: t2.nano, t2.micro, t2.small, t3.nano, t3.micro, and t3.small
-Read the Concurrently running instances limits details documented in the EC2 service details below to be aware of further restrictions.
-Recommendation: size  to your actual need to avoid using up your cost budget.
-AWS Elastic Beanstalk
+
+AWS [Elastic Beanstalk](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/concepts-roles.html?icmpid=docs_elasticbeanstalk_console)
 
 To create an application: choose Create Application, give it an application name,  choose a platform, then choose Configure more options. Scroll down to the Security panel and choose Edit. For Service role, choose LabRole. If the environment is in the us-east-1 AWS Region, for EC2 key pair, choose vockey. For IAM instance profile, choose LabInstanceProfile. Choose Save, then choose Create app.
 Supported Instance types: nano, micro, small, medium, and large. If you attempt to launch a larger instance type, it will be terminated.
+
 Amazon Elastic Compute Cloud (Amazon EC2)
 
 Amazon Machine Images (AMIs) – You can use Amazon provided Linux and Microsoft Windows AMIs
 Instances – You can only launch the following instance types: t2.nano, t2.micro, t2.small, t2.medium,t3.nano, t3.micro, t3.small and t3.medium
+
 Amazon Elastic Block Store (Amazon EBS) volumes – You can use volumes in sizes up to 35 GB and of type General Purpose SSD (gp2)
 On-Demand Instances only
 Maximum of 9 concurrently running EC2 instances, regardless of instance size. If you attempt to launch more, the excess instances will be terminated (and 9 will be left running).
@@ -57,14 +58,13 @@ Supported instance types: nano, micro, small, and medium (Tip: choose Burstable 
 Supported storage types: EBS volumes - size up to 100 GB and type General Purpose SSD (gp2). PIOPS storage types are not supported.
 On-Demand DB instance class types only.
 Enhanced monitoring is not supported (you must uncheck this default setting in the Additional configuration / Monitoring panel).
+
 Amazon Route 53
 
-You cannot register a domain
 Amazon Simple Notification Service (Amazon SNS)
 
 Amazon Simple Storage Service (Amazon S3)
 
-You cannot create a vault lock
 AWS Systems Manager (SSM)
 
 A role named LabRole and an instance profile named LabInstanceProfile have been pre-created for you. You can attach the role (via the instance profile) to an EC2 instance when you want to access an EC2 instance (terminal in the browser) using AWS Systems Manager Session Manager.
