@@ -5,6 +5,7 @@ The following services can be used. Specific limitations apply as documented.  S
 AWS [Could9](https://docs.aws.amazon.com/cloud9/latest/user-guide/welcome.html)
 
 Supported Instance types: nano, micro, and small.
+
 AWS CloudFormation
 
 Amazon [CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/GettingStarted.html)
