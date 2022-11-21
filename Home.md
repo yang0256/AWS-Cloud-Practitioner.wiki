@@ -1,5 +1,7 @@
 my study notes on AWS exames
 
+[AWS documents](https://docs.aws.amazon.com/index.html)
+
 The following services can be used. Specific limitations apply as documented.  Services restrictions are subject to change.
 
 AWS [Could9](https://docs.aws.amazon.com/cloud9/latest/user-guide/welcome.html)
@@ -10,7 +12,7 @@ AWS CloudFormation
 
 Amazon [CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/GettingStarted.html)
 
-AWS CloudShell
+AWS [CloudShell](https://docs.aws.amazon.com/cloudshell/latest/userguide/welcome.html)
 
 AWS CloudTrail
 
