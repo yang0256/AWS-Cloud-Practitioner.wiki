@@ -7,7 +7,7 @@ AWS Cloud9
 Supported Instance types: nano, micro, and small.
 AWS CloudFormation
 
-Amazon CloudFront
+Amazon [CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/GettingStarted.html)
 
 AWS CloudShell
 
